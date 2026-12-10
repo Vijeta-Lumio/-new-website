@@ -45,31 +45,31 @@
   }
 
   const heroProducts = [
-    { name: "Crimson Pulse", price: "$29", color: "#ffffff", ink: "#141414", print: "RT" },
-    { name: "Onyx Ember", price: "$31", color: "#ffffff", ink: "#141414", print: "X" },
-    { name: "Scarlet Wave", price: "$30", color: "#ffffff", ink: "#141414", print: "W" },
-    { name: "Black Bolt", price: "$28", color: "#ffffff", ink: "#141414", print: "B" },
-    { name: "Ruby Strike", price: "$33", color: "#ffffff", ink: "#141414", print: "05" },
-    { name: "Midnight Core", price: "$30", color: "#ffffff", ink: "#141414", print: "R" }
+    { name: "Crimson Pulse", price: "$29", color: "#e11d2a", ink: "#ffffff", print: "RT" },
+    { name: "Onyx Ember", price: "$31", color: "#e11d2a", ink: "#ffffff", print: "X" },
+    { name: "Scarlet Wave", price: "$30", color: "#e11d2a", ink: "#ffffff", print: "W" },
+    { name: "Black Bolt", price: "$28", color: "#e11d2a", ink: "#ffffff", print: "B" },
+    { name: "Ruby Strike", price: "$33", color: "#e11d2a", ink: "#ffffff", print: "05" },
+    { name: "Midnight Core", price: "$30", color: "#e11d2a", ink: "#ffffff", print: "R" }
   ];
 
   const newUpcoming = [
-    { type: "tshirt", name: "Crimson Tee", price: "$29", color: "#ffffff", ink: "#141414", print: "RT" },
-    { type: "pants", name: "Onyx Cargo", price: "$49", color: "#ffffff", ink: "#141414", print: "C" },
-    { type: "top", name: "Scarlet Crop", price: "$35", color: "#ffffff", ink: "#141414", print: "T" },
-    { type: "gown", name: "Ember Gown", price: "$89", color: "#ffffff", ink: "#141414", print: "G" },
-    { type: "tshirt", name: "Midnight Tee", price: "$27", color: "#ffffff", ink: "#141414", print: "M" },
-    { type: "pants", name: "Ruby Joggers", price: "$45", color: "#ffffff", ink: "#141414", print: "J" },
-    { type: "gown", name: "Black Gown", price: "$95", color: "#ffffff", ink: "#141414", print: "B" }
+    { type: "tshirt", name: "Crimson Tee", price: "$29", color: "#e11d2a", ink: "#ffffff", print: "RT" },
+    { type: "pants", name: "Onyx Cargo", price: "$49", color: "#e11d2a", ink: "#ffffff", print: "C" },
+    { type: "top", name: "Scarlet Crop", price: "$35", color: "#e11d2a", ink: "#ffffff", print: "T" },
+    { type: "gown", name: "Ember Gown", price: "$89", color: "#e11d2a", ink: "#ffffff", print: "G" },
+    { type: "tshirt", name: "Midnight Tee", price: "$27", color: "#e11d2a", ink: "#ffffff", print: "M" },
+    { type: "pants", name: "Ruby Joggers", price: "$45", color: "#e11d2a", ink: "#ffffff", print: "J" },
+    { type: "gown", name: "Black Gown", price: "$95", color: "#e11d2a", ink: "#ffffff", print: "B" }
   ];
 
   const oldProducts = [
-    { type: "tshirt", name: "Classic Crimson", price: "$27", color: "#ffffff", ink: "#141414", print: "RT" },
-    { type: "tshirt", name: "Onyx Core", price: "$29", color: "#ffffff", ink: "#141414", print: "OC" },
-    { type: "pants", name: "Vintage Cargo", price: "$44", color: "#ffffff", ink: "#141414", print: "V" },
-    { type: "top", name: "Retro Tank", price: "$24", color: "#ffffff", ink: "#141414", print: "R" },
-    { type: "gown", name: "Classic Gown", price: "$85", color: "#ffffff", ink: "#141414", print: "C" },
-    { type: "tshirt", name: "Ruby Heat", price: "$33", color: "#ffffff", ink: "#141414", print: "RH" }
+    { type: "tshirt", name: "Classic Crimson", price: "$27", color: "#e11d2a", ink: "#ffffff", print: "RT" },
+    { type: "tshirt", name: "Onyx Core", price: "$29", color: "#e11d2a", ink: "#ffffff", print: "OC" },
+    { type: "pants", name: "Vintage Cargo", price: "$44", color: "#e11d2a", ink: "#ffffff", print: "V" },
+    { type: "top", name: "Retro Tank", price: "$24", color: "#e11d2a", ink: "#ffffff", print: "R" },
+    { type: "gown", name: "Classic Gown", price: "$85", color: "#e11d2a", ink: "#ffffff", print: "C" },
+    { type: "tshirt", name: "Ruby Heat", price: "$33", color: "#e11d2a", ink: "#ffffff", print: "RH" }
   ];
 
   const ring = document.getElementById("heroRing");
