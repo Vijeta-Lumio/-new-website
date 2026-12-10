@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REDTHREAD — Red & Black Streetwear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="#home" class="brand">RED<span>THREAD</span></a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#new">New Upcoming</a></li>
+    <li><a href="#collection">Old Products</a></li>
+    <li><a href="#suggestions">Suggestions</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="cart-btn" type="button" aria-label="Cart">
+    <span class="cart-icon">🛒</span>
+    <span class="cart-count" id="cartCount">0</span>
+  </button>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-copy">
+    <span class="eyebrow">New Drop • 2026</span>
+    <h1>WEAR THE<br><em>RED</em> REVOLUTION</h1>
+    <p>Bold streetwear in fire red and jet black — tees, pants, tops and gowns engineered to stand out. Limited runs, heavyweight fabric, zero compromise.</p>
+    <div class="hero-actions">
+      <a href="#collection" class="btn btn-red">Shop Now</a>
+      <a href="#new" class="btn btn-ghost">New Upcoming</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>24k+</strong><span>Happy customers</span></div>
+      <div><strong>4.9/5</strong><span>Average rating</span></div>
+      <div><strong>100%</strong><span>Premium fabric</span></div>
+    </div>
+  </div>
+
+  <div class="hero-stage">
+    <div class="ring-wrap">
+      <div class="ring" id="heroRing"></div>
+    </div>
+    <div class="ring-controls">
+      <button class="ring-arrow" id="ringPrev" type="button" aria-label="Previous shirt">‹</button>
+      <div class="ring-info">
+        <span class="ring-name" id="ringName">—</span>
+        <span class="ring-price" id="ringPrice">$0</span>
+      </div>
+      <button class="ring-arrow" id="ringNext" type="button" aria-label="Next shirt">›</button>
+    </div>
+    <div class="ring-dots" id="ringDots"></div>
+  </div>
+</header>
+
+<section class="section new" id="new">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">Fresh Drops</span>
+      <h2>New Upcoming Products</h2>
+      <p class="head-sub">T-shirts, pants, tops and gowns — coming soon in fire red &amp; jet black.</p>
+    </div>
+    <div class="scroll-controls">
+      <button class="ring-arrow" id="scrollLeft" type="button" aria-label="Scroll left">‹</button>
+      <button class="ring-arrow" id="scrollRight" type="button" aria-label="Scroll right">›</button>
+    </div>
+  </div>
+  <div class="h-scroll" id="newTrack"></div>
+</section>
+
+<section class="section collection" id="collection">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">Classic Collection</span>
+      <h2>Old Products</h2>
+    </div>
+    <p class="head-note">Our best-selling classics. Pick your fit — buy now or add to cart.</p>
+  </div>
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<section class="section suggestions" id="suggestions">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">Your Voice</span>
+      <h2>Customer Suggestions</h2>
+      <p class="head-sub">Ideas from our community — and a box to send us yours.</p>
+    </div>
+  </div>
+  <div class="suggestions-layout">
+    <div class="review-list" id="reviewList">
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"The heavyweight cotton feels premium and the red print pops. Would love a cropped top next."</p>
+        <div class="reviewer"><span class="avatar">A</span><div><strong>Aarav M.</strong><span>Verified buyer</span></div></div>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Fits perfectly and the colour hasn't faded after ten washes. Please restock the Onyx Cargo in XL."</p>
+        <div class="reviewer"><span class="avatar">S</span><div><strong>Sara K.</strong><span>Verified buyer</span></div></div>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★☆</div>
+        <p>"Love the red &amp; black design language. A minimalist logo gown in black would be stunning."</p>
+        <div class="reviewer"><span class="avatar">R</span><div><strong>Rohan D.</strong><span>Verified buyer</span></div></div>
+      </article>
+    </div>
+
+    <form class="message-form" id="messageForm">
+      <h3>Send Us a Message</h3>
+      <p>Tell us which new product or design you want to see next.</p>
+      <label>Your name
+        <input type="text" name="name" placeholder="e.g. Aarav" required>
+      </label>
+      <label>Email
+        <input type="email" name="email" placeholder="you@email.com" required>
+      </label>
+      <label>Your message
+        <textarea name="message" rows="4" placeholder="Describe the product, colour or fit you'd love…" required></textarea>
+      </label>
+      <button type="submit" class="btn btn-red">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer" id="contact">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="brand">RED<span>THREAD</span></a>
+      <p>Bold red &amp; black streetwear for people who refuse to blend in. Tees, pants, tops and gowns made to move with you.</p>
+      <div class="socials">
+        <a href="#contact">Instagram</a>
+        <a href="#contact">TikTok</a>
+        <a href="#contact">Twitter</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <ul class="footer-contact">
+        <li><span>✉</span> hello@redthread.store</li>
+        <li><span>☎</span> +1 (800) 555-0199</li>
+        <li><span>⌂</span> 21 Ember Street, Studio 4, New York</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#new">New Upcoming</a></li>
+        <li><a href="#collection">Old Products</a></li>
+        <li><a href="#suggestions">Suggestions</a></li>
+        <li><a href="#home">Home</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Our Brand</h4>
+      <p>REDTHREAD is an independent streetwear label built on contrast — fire red energy on jet black confidence. Designed in New York, shipped worldwide.</p>
+      <a href="#suggestions" class="footer-link">Share your idea →</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> REDTHREAD. All rights reserved.</p>
+    <p>Designed with fire &amp; thread.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="main.js"></script>
+</body>
+</html>
